@@ -1,5 +1,12 @@
 # Flat-Adaptive Inverse-Square Normal Form with Kelvin-Mellin Structure
 
+
+<!-- HERO_ANIMATION:BEGIN -->
+![Flat-adaptive inverse-square normal form](images/flat_inverse_square_normal_form.gif)
+
+_Hero animation: **Flat-adaptive inverse-square normal form**. [Download high-resolution MP4](images/flat_inverse_square_normal_form.mp4)._
+<!-- HERO_ANIMATION:END -->
+
 **ID:** `eq-flat-adaptive-inverse-square-normal-form-with-kelvin-mel`  
 **Tier:** derived  
 **Score:** 94  
